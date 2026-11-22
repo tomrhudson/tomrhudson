@@ -4,27 +4,23 @@ I help companies stop blaming their software for problems that started long befo
 
 I'm a business operations consultant who uses ERP and AI as tools — not an ERP guy who dabbles in business. The difference matters; most system rollouts go sideways because nobody did the foundational work on people and processes first. I've spent my career in that gap — harmonizing operations, aligning incentives, and making sure the technology actually serves the strategy instead of the other way around.
 
-## What I'm building right now
+## Selected work
 
-**Python** — automation, tooling, and AI/LLM projects (solving real ops problems, not building demos)
+- **Spark Bench** compares DGX Spark serving configurations so you can see what runs and how it performs under load. [Browse the benchmarks](https://tomrhudson-ai.com/)
+- **OpenClaw Config Ops** helps you audit, validate, and roll back changes to OpenClaw configuration. [View the skill](https://github.com/tomrhudson/openclaw-config-ops)
+- **Emmaus Atlas** lets you explore connections between Old and New Testament passages and read the sources behind them. [Explore the atlas](https://emmaus-atlas.org/)
 
-**Shell/Bash** — because some things just need a script and a cron job
+## Connect
 
-**Swift** — macOS, iOS, watchOS for the Apple ecosystem
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hudsonthomas) [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://tomrhudson.com) [![Spark Bench](https://img.shields.io/badge/Spark%20Bench-6D28D9?style=for-the-badge)](https://tomrhudson-ai.com/)
 
 ## The backstory
 
-I wrote my first lines of code in Atari BASIC on an Atari XEGS as a kid. From there it was VB, ASP, C#, fat-client/n-tier architectures with Oracle and SQL Server backends — the kind of work where you learn that a system is only as good as the process feeding it. That lesson stuck.
+I wrote my first lines of code in Atari BASIC on an Atari XEGS as a kid. Building business software taught me that a system is only as good as the process feeding it. That lesson stuck.
 
 ## Beyond the terminal
 
-I teach meditation and yoga, guide outdoor trips in New Hampshire, and have a pattern I didn't notice until it was obvious — I learn something deeply, then I teach it. Kenpo, shooting, personal defense, Linux, yoga. My goal as a consultant is the same: teach them how to fish and leave.
-
----
-
-### Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hudsonthomas) [![Website](https://img.shields.io/badge/tomrhudson.com-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://tomrhudson.com) [![Spark Bench](https://img.shields.io/badge/Spark%20Bench-6D28D9?style=for-the-badge)](https://tomrhudson-ai.com/)
+I teach meditation and yoga and guide outdoor trips in New Hampshire. I have a habit of learning something deeply and then teaching it. My goal as a consultant is the same. Teach them how to fish and leave.
 
 ---
 
