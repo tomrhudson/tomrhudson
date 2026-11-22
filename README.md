@@ -24,8 +24,7 @@ I teach meditation and yoga, guide outdoor trips in New Hampshire, and have a pa
 
 ### Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hudsonthomas)
-[![Website](https://img.shields.io/badge/tomrhudson.com-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://tomrhudson.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hudsonthomas) [![Website](https://img.shields.io/badge/tomrhudson.com-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://tomrhudson.com) [![Spark Bench](https://img.shields.io/badge/Spark%20Bench-6D28D9?style=for-the-badge)](https://tomrhudson-ai.com/)
 
 ---
 
