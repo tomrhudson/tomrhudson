@@ -5,8 +5,13 @@ on:
     - cron: '*/30 * * * *'
   workflow_dispatch:
 
+permissions: {}
+
 jobs:
   build:
+    # This job commits activity updates to the profile README.
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
 
     steps:
