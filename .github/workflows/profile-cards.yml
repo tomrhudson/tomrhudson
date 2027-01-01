@@ -1,0 +1,80 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: '17 11 * * *'
+  workflow_dispatch: # Manual runs only generate a preview.
+
+permissions: {}
+concurrency: profile-cards
+
+jobs:
+  render:
+    if: github.repository == 'tomrhudson/tomrhudson' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # Empty core_version uses the renderer pinned in the action's lockfile.
+      - name: Render public GitHub stats
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=tomrhudson&show_icons=true&theme=dark&hide_border=true
+          core_version: ''
+          fail_on_error: 'true'
+          path: cards/stats.svg
+      - name: Render top languages
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=tomrhudson&layout=compact&theme=dark&hide_border=true
+          core_version: ''
+          fail_on_error: 'true'
+          path: cards/top-langs.svg
+      - name: Validate both cards
+        run: python3 .github/validate-cards.py cards
+      - name: Save the validated pair
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: profile-cards
+          path: |
+            assets/stats.svg
+            assets/top-langs.svg
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: render
+    if: github.event_name == 'schedule' && github.repository == 'tomrhudson/tomrhudson' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: profile-cards
+          path: ${{ runner.temp }}/cards
+          digest-mismatch: error
+      - name: Revalidate and publish only changed cards
+        shell: bash
+        run: |
+          set -euo pipefail
+          cards=(assets/stats.svg assets/top-langs.svg)
+          git ls-files --error-unmatch -- "${cards[@]}" >/dev/null
+          python3 .github/validate-cards.py "$RUNNER_TEMP/cards"
+          if git diff --quiet HEAD -- "${cards[@]}"; then
+            echo "Both cards are unchanged."
+            exit 0
+          fi
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --only -m 'Refresh GitHub profile cards' -- "${cards[@]}"
+          git push origin HEAD:refs/heads/master
