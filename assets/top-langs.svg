@@ -58,6 +58,8 @@
   .lang-progress{
     animation: growWidthAnimation 0.6s ease-in-out forwards;
   }
+  .progress-background { fill: #ddd; }
+
 
 
 
@@ -83,9 +85,15 @@
       </style>
 
 
+      <defs>
+
+
+      </defs>
+
 
       <rect
         data-testid="card-bg"
+        class="card-bg"
         x="0.5"
         y="0.5"
         rx="4.5"
@@ -129,17 +137,7 @@
         data-testid="lang-progress"
         x="0"
         y="0"
-        width="183.1"
-        height="8"
-        fill="#f1e05a"
-      />
-
-      <rect
-        mask="url(#rect-mask)"
-        data-testid="lang-progress"
-        x="183.1"
-        y="0"
-        width="29.04"
+        width="99.41"
         height="8"
         fill="#3572A5"
       />
@@ -147,29 +145,29 @@
       <rect
         mask="url(#rect-mask)"
         data-testid="lang-progress"
-        x="212.14"
+        x="99.41"
         y="0"
-        width="13.88"
+        width="56.24"
         height="8"
-        fill="#3178c6"
+        fill="#f1e05a"
       />
 
       <rect
         mask="url(#rect-mask)"
         data-testid="lang-progress"
-        x="226.01999999999998"
+        x="155.65"
         y="0"
-        width="19.83"
+        width="49.4"
         height="8"
-        fill="#663399"
+        fill="#438eff"
       />
 
       <rect
         mask="url(#rect-mask)"
         data-testid="lang-progress"
-        x="235.85"
+        x="205.05"
         y="0"
-        width="18.73"
+        width="16.31"
         height="8"
         fill="#89e051"
       />
@@ -177,55 +175,65 @@
       <rect
         mask="url(#rect-mask)"
         data-testid="lang-progress"
-        x="244.57999999999998"
+        x="221.36"
         y="0"
-        width="15.42"
+        width="14.94"
         height="8"
-        fill="#e34c26"
+        fill="#ff5a03"
+      />
+
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="236.3"
+        y="0"
+        width="13.7"
+        height="8"
+        fill="#663399"
       />
 
 
   <g transform="translate(0, 25)">
     <g transform="translate(0, 0)"><g transform="translate(0, 0)">
   <g class="stagger" style="animation-delay: 450ms">
-    <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+    <circle cx="5" cy="6" r="5" fill="#3572A5" />
     <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-      JavaScript 73.24%
+      Python 39.76%
     </text>
   </g>
 </g><g transform="translate(0, 25)">
   <g class="stagger" style="animation-delay: 600ms">
-    <circle cx="5" cy="6" r="5" fill="#3572A5" />
+    <circle cx="5" cy="6" r="5" fill="#f1e05a" />
     <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-      Python 11.61%
+      JavaScript 22.50%
     </text>
   </g>
 </g><g transform="translate(0, 50)">
   <g class="stagger" style="animation-delay: 750ms">
-    <circle cx="5" cy="6" r="5" fill="#3178c6" />
+    <circle cx="5" cy="6" r="5" fill="#438eff" />
     <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-      TypeScript 5.55%
+      Objective-C 19.76%
     </text>
   </g>
 </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
   <g class="stagger" style="animation-delay: 450ms">
-    <circle cx="5" cy="6" r="5" fill="#663399" />
+    <circle cx="5" cy="6" r="5" fill="#89e051" />
     <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-      CSS 3.93%
+      Shell 6.52%
     </text>
   </g>
 </g><g transform="translate(0, 25)">
   <g class="stagger" style="animation-delay: 600ms">
-    <circle cx="5" cy="6" r="5" fill="#89e051" />
+    <circle cx="5" cy="6" r="5" fill="#ff5a03" />
     <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-      Shell 3.49%
+      Astro 5.98%
     </text>
   </g>
 </g><g transform="translate(0, 50)">
   <g class="stagger" style="animation-delay: 750ms">
-    <circle cx="5" cy="6" r="5" fill="#e34c26" />
+    <circle cx="5" cy="6" r="5" fill="#663399" />
     <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-      HTML 2.17%
+      CSS 5.48%
     </text>
   </g>
 </g></g>
