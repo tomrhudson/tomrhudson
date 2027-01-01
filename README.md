@@ -27,7 +27,7 @@ I teach meditation and yoga and guide outdoor trips in New Hampshire. I have a h
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-blond-sigma-29.vercel.app/api?username=tomrhudson&show_icons=true&theme=dark&hide_border=true" alt="Tom's GitHub Stats" />
+  <img src="assets/stats.svg" alt="Tom's GitHub Stats" />
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ I teach meditation and yoga and guide outdoor trips in New Hampshire. I have a h
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-blond-sigma-29.vercel.app/api/top-langs/?username=tomrhudson&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+  <img src="assets/top-langs.svg" alt="Top Languages" />
 </p>
 
 > Reflects public repositories only
