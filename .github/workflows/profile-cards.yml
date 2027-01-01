@@ -3,7 +3,12 @@ name: Refresh profile cards
 on:
   schedule:
     - cron: '17 11 * * *'
-  workflow_dispatch: # Manual runs only generate a preview.
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish changed cards to master (owner only). Leave unchecked for a preview.'
+        type: boolean
+        default: false
 
 permissions: {}
 concurrency: profile-cards
@@ -50,7 +55,13 @@ jobs:
 
   publish:
     needs: render
-    if: github.event_name == 'schedule' && github.repository == 'tomrhudson/tomrhudson' && github.ref == 'refs/heads/master'
+    if: >-
+      github.repository == 'tomrhudson/tomrhudson' &&
+      github.ref == 'refs/heads/master' &&
+      (github.event_name == 'schedule' ||
+       (github.event_name == 'workflow_dispatch' && inputs.publish &&
+        github.actor == github.repository_owner &&
+        github.triggering_actor == github.repository_owner))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
